@@ -9,7 +9,7 @@ public class project {
 
     static String url = "jdbc:mysql://localhost:3306/hms";
     static String username = "root";
-    static String pwd = "ab17";
+    static String pwd = "your_password";
 
     public static void main(String[] args) {
 
