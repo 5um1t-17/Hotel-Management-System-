@@ -1,1 +1,1 @@
-Hotel management system using java and MYSQL
+Hospital management system using java and MYSQL
